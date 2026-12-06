@@ -376,8 +376,8 @@
 "runtime": 113,
 "budget": 155000000,
 "revenue": 415686217,
-"vote_average": 6.4,
-"vote_count": 6100,
+"vote_average": 6.445,
+"vote_count": 6108,
 "directors": [
 "Michael Apted"
 ],
@@ -397,7 +397,7 @@
 "budget": null,
 "revenue": null,
 "vote_average": 6.795,
-"vote_count": 1029,
+"vote_count": 1030,
 "directors": [
 "David Gelb"
 ],
@@ -418,8 +418,8 @@
 "runtime": 106,
 "budget": null,
 "revenue": null,
-"vote_average": 6.426,
-"vote_count": 666,
+"vote_average": 6.42,
+"vote_count": 671,
 "directors": [
 "Robert Lorenz"
 ],
@@ -440,8 +440,8 @@
 "runtime": 85,
 "budget": 42000000,
 "revenue": 102147396,
-"vote_average": 6.339,
-"vote_count": 2121,
+"vote_average": 6.338,
+"vote_count": 2136,
 "directors": [
 "Akiva Schaffer"
 ],
@@ -525,8 +525,8 @@
 "runtime": 91,
 "budget": 20000000,
 "revenue": 37900000,
-"vote_average": 6.278,
-"vote_count": 1009,
+"vote_average": 6.275,
+"vote_count": 1011,
 "directors": [
 "Buddy Van Horn"
 ],
@@ -586,8 +586,8 @@
 "runtime": 119,
 "budget": 50000000,
 "revenue": 173700000,
-"vote_average": 6.144,
-"vote_count": 2954,
+"vote_average": 6.146,
+"vote_count": 2963,
 "directors": [
 "Adam McKay"
 ],
@@ -606,8 +606,8 @@
 "runtime": 118,
 "budget": 11000000,
 "revenue": 17050017,
-"vote_average": 6.602,
-"vote_count": 546,
+"vote_average": 6.598,
+"vote_count": 551,
 "directors": [
 "Bill Condon"
 ],
@@ -628,8 +628,8 @@
 "runtime": 113,
 "budget": null,
 "revenue": null,
-"vote_average": 6.158,
-"vote_count": 697,
+"vote_average": 6.154,
+"vote_count": 701,
 "directors": [
 "Jonathan Hensleigh"
 ],
@@ -672,8 +672,8 @@
 "runtime": 125,
 "budget": 24500000,
 "revenue": 17200000,
-"vote_average": 7.396,
-"vote_count": 1632,
+"vote_average": 7.397,
+"vote_count": 1636,
 "directors": [
 "Roland Joffé"
 ],
@@ -693,8 +693,8 @@
 "runtime": 141,
 "budget": 11000000,
 "revenue": 35000000,
-"vote_average": 6.972,
-"vote_count": 1240,
+"vote_average": 6.968,
+"vote_count": 1243,
 "directors": [
 "John Boorman"
 ],
@@ -797,7 +797,7 @@
 "budget": 28000000,
 "revenue": 31600000,
 "vote_average": 6.717,
-"vote_count": 749,
+"vote_count": 750,
 "directors": [
 "Michael Caton-Jones"
 ],
@@ -817,8 +817,8 @@
 "runtime": 142,
 "budget": 32000000,
 "revenue": 1279761,
-"vote_average": 5.827,
-"vote_count": 101,
+"vote_average": 5.738,
+"vote_count": 105,
 "directors": [
 "Guy Moshe"
 ],
@@ -943,8 +943,8 @@
 "runtime": 99,
 "budget": null,
 "revenue": null,
-"vote_average": 6.632,
-"vote_count": 277,
+"vote_average": 6.6,
+"vote_count": 298,
 "directors": [
 "Mark Vanselow"
 ],
@@ -965,8 +965,8 @@
 "runtime": 115,
 "budget": 18000000,
 "revenue": 1220058,
-"vote_average": 6.407,
-"vote_count": 664,
+"vote_average": 6.409,
+"vote_count": 666,
 "directors": [
 "David Von Ancken"
 ],
@@ -1052,7 +1052,7 @@
 "budget": 60000000,
 "revenue": 470759687,
 "vote_average": 7.435,
-"vote_count": 8891,
+"vote_count": 8915,
 "directors": [
 "Phil Lord",
 "Christopher Miller"
@@ -1073,8 +1073,8 @@
 "runtime": 128,
 "budget": null,
 "revenue": 3900000,
-"vote_average": 7.182,
-"vote_count": 461,
+"vote_average": 7.172,
+"vote_count": 464,
 "directors": [
 "Neil Jordan"
 ],
@@ -1143,7 +1143,7 @@
 "budget": 130000000,
 "revenue": 218366336,
 "vote_average": 7.109,
-"vote_count": 5400,
+"vote_count": 5417,
 "directors": [
 "Ridley Scott"
 ],
@@ -1228,7 +1228,7 @@
 "budget": 9000000,
 "revenue": 17768900,
 "vote_average": 5.967,
-"vote_count": 559,
+"vote_count": 561,
 "directors": [
 "Menahem Golan"
 ],
@@ -1269,8 +1269,8 @@
 "runtime": 89,
 "budget": null,
 "revenue": 364355,
-"vote_average": 6.122,
-"vote_count": 238,
+"vote_average": 6.117,
+"vote_count": 239,
 "directors": [
 "Oliver Hirschbiegel"
 ],
@@ -1312,8 +1312,8 @@
 "runtime": 114,
 "budget": 28000000,
 "revenue": 58834384,
-"vote_average": 6.35,
-"vote_count": 3153,
+"vote_average": 6.349,
+"vote_count": 3160,
 "directors": [
 "Scott Frank"
 ],
@@ -1377,7 +1377,7 @@
 "budget": 20000000,
 "revenue": 27187385,
 "vote_average": 6.031,
-"vote_count": 286,
+"vote_count": 287,
 "directors": [
 "Anthony Silverston"
 ],
@@ -1419,8 +1419,8 @@
 "runtime": 90,
 "budget": 15000000,
 "revenue": 1143856,
-"vote_average": 5.4,
-"vote_count": 253,
+"vote_average": 5.37,
+"vote_count": 254,
 "directors": [
 "Richard Eyre"
 ],
@@ -1463,7 +1463,7 @@
 "budget": 25000000,
 "revenue": 16900000,
 "vote_average": 6.858,
-"vote_count": 551,
+"vote_count": 553,
 "directors": [
 "Neil Jordan"
 ],
@@ -1504,8 +1504,8 @@
 "runtime": 142,
 "budget": 489900000,
 "revenue": 1074144248,
-"vote_average": 6.235,
-"vote_count": 11376,
+"vote_average": 6.233,
+"vote_count": 11406,
 "directors": [
 "J.J. Abrams"
 ],
@@ -1545,8 +1545,8 @@
 "runtime": 116,
 "budget": 40000000,
 "revenue": 86400000,
-"vote_average": 6.05,
-"vote_count": 4602,
+"vote_average": 6.052,
+"vote_count": 4614,
 "directors": [
 "Seth MacFarlane"
 ],
@@ -1586,8 +1586,8 @@
 "runtime": 104,
 "budget": 30000000,
 "revenue": 49263404,
-"vote_average": 6.238,
-"vote_count": 1161,
+"vote_average": 6.24,
+"vote_count": 1165,
 "directors": [
 "Doug Ellin"
 ],
@@ -1609,7 +1609,7 @@
 "budget": 125000000,
 "revenue": 493214993,
 "vote_average": 5.919,
-"vote_count": 6964,
+"vote_count": 6976,
 "directors": [
 "Louis Leterrier"
 ],
@@ -1630,8 +1630,8 @@
 "runtime": 136,
 "budget": 115000000,
 "revenue": 1046515409,
-"vote_average": 6.582,
-"vote_count": 16477,
+"vote_average": 6.583,
+"vote_count": 16514,
 "directors": [
 "George Lucas"
 ],
@@ -1652,8 +1652,8 @@
 "runtime": 142,
 "budget": 120000000,
 "revenue": 649398328,
-"vote_average": 6.597,
-"vote_count": 14941,
+"vote_average": 6.598,
+"vote_count": 14972,
 "directors": [
 "George Lucas"
 ],
@@ -1673,8 +1673,8 @@
 "runtime": 137,
 "budget": 28000000,
 "revenue": 1749201,
-"vote_average": 5.9,
-"vote_count": 665,
+"vote_average": 5.91,
+"vote_count": 666,
 "directors": [
 "Paul Haggis"
 ],
@@ -1717,7 +1717,7 @@
 "budget": 31000000,
 "revenue": 106683817,
 "vote_average": 6.533,
-"vote_count": 576,
+"vote_count": 578,
 "directors": [
 "Michael Apted"
 ],
@@ -1780,8 +1780,8 @@
 "runtime": 115,
 "budget": 68000000,
 "revenue": 215863606,
-"vote_average": 6.327,
-"vote_count": 8295,
+"vote_average": 6.326,
+"vote_count": 8314,
 "directors": [
 "Seth MacFarlane"
 ],
@@ -1844,8 +1844,8 @@
 "runtime": 107,
 "budget": 50000000,
 "revenue": 222809600,
-"vote_average": 6.815,
-"vote_count": 5977,
+"vote_average": 6.813,
+"vote_count": 5994,
 "directors": [
 "Jaume Collet-Serra"
 ],
@@ -1867,8 +1867,8 @@
 "runtime": 85,
 "budget": 42000000,
 "revenue": 120885527,
-"vote_average": 5.9,
-"vote_count": 1086,
+"vote_average": 5.913,
+"vote_count": 1091,
 "directors": [
 "Peter Lepeniotis"
 ],
@@ -1892,7 +1892,7 @@
 "directors": [
 "Nick Morris"
 ],
-"poster_path": "/epj1q8EWrJYUOpKHaLFA32sZ02T.jpg",
+"poster_path": "/n8MICLDB8cLMz0yYN0l9iw68gmF.jpg",
 "overview": "In 1978 Jeff Wayne composed and produced one of the most ground-breaking and bestselling musical works of all time. In 2006 Jeff Wayne's Musical Version of The War of The Worlds took to the stage with audiences and critics hailing it as one of the most innovative combinations of music, technology and live performance.  Now in 2013 The New Generation production is launched . With an all-star cast including Liam Neeson, Marti Pellow, Jason Donovan, Kaiser Chiefs' Ricky Wilson, Jetblack's Will Stapleton and Wicked's Kerry Ellis, plus stunning new 3D holography and a 3-ton 35ft Martian Fighting Machine, it's truly a musical multi-media extravaganza. Filmed Live at London's O2 Arena, Jeff Wayne's Musical Version of The War of The Worlds is a show not to be missed!",
 "imdb_id": "tt2916786",
 "trailer": "3Y51SfuWoAw"
@@ -1909,8 +1909,8 @@
 "runtime": 114,
 "budget": 50000000,
 "revenue": 71561644,
-"vote_average": 6.435,
-"vote_count": 3095,
+"vote_average": 6.436,
+"vote_count": 3101,
 "directors": [
 "Jaume Collet-Serra"
 ],
@@ -1929,8 +1929,8 @@
 "runtime": 76,
 "budget": null,
 "revenue": null,
-"vote_average": 6.817,
-"vote_count": 30,
+"vote_average": 6.919,
+"vote_count": 31,
 "directors": [
 "Jason Hillhouse"
 ],
@@ -1951,8 +1951,8 @@
 "runtime": 150,
 "budget": 225000000,
 "revenue": 419665568,
-"vote_average": 6.639,
-"vote_count": 7031,
+"vote_average": 6.6,
+"vote_count": 7043,
 "directors": [
 "Andrew Adamson"
 ],
@@ -1996,7 +1996,7 @@
 "budget": 43000000,
 "revenue": 47309313,
 "vote_average": 7.319,
-"vote_count": 3704,
+"vote_count": 3708,
 "directors": [
 "J. A. Bayona"
 ],
@@ -2017,7 +2017,7 @@
 "budget": 48000000,
 "revenue": 325800000,
 "vote_average": 6.269,
-"vote_count": 6366,
+"vote_count": 6380,
 "directors": [
 "Olivier Megaton"
 ],
@@ -2038,8 +2038,8 @@
 "runtime": 132,
 "budget": 25000000,
 "revenue": 8613462,
-"vote_average": 6.764,
-"vote_count": 683,
+"vote_average": 6.762,
+"vote_count": 684,
 "directors": [
 "Roger Donaldson"
 ],
@@ -2103,7 +2103,7 @@
 "budget": 150000000,
 "revenue": 374218673,
 "vote_average": 7.733,
-"vote_count": 23602,
+"vote_count": 23646,
 "directors": [
 "Christopher Nolan"
 ],
@@ -2148,8 +2148,8 @@
 "vote_average": 7.3,
 "vote_count": 54,
 "directors": [
-"Michael Hewitt",
-"Dermot Lavery"
+"Dermot Lavery",
+"Michael Hewitt"
 ],
 "poster_path": "/fEDWUQyG1jvd3SbD8pwzEoVuWRA.jpg",
 "overview": "Brothers addicted to speed at any price. Documentary following the motorcycle road racing careers, and fate, of the Dunlop family.",
@@ -2188,8 +2188,8 @@
 "runtime": 96,
 "budget": 14000000,
 "revenue": 13657649,
-"vote_average": 6.146,
-"vote_count": 1947,
+"vote_average": 6.147,
+"vote_count": 1954,
 "directors": [
 "Atom Egoyan"
 ],
@@ -2208,8 +2208,8 @@
 "runtime": 85,
 "budget": 12000000,
 "revenue": 1080362,
-"vote_average": 7.378,
-"vote_count": 147,
+"vote_average": 7.368,
+"vote_count": 148,
 "directors": [
 "Roger Allers",
 "Bill Plympton",
@@ -2281,8 +2281,8 @@
 "runtime": 114,
 "budget": 115000000,
 "revenue": 164989338,
-"vote_average": 6.3,
-"vote_count": 5176,
+"vote_average": 6.287,
+"vote_count": 5182,
 "directors": [
 "Cedric Nicolas-Troyan"
 ],
@@ -2324,8 +2324,8 @@
 "runtime": 45,
 "budget": null,
 "revenue": null,
-"vote_average": 7.5,
-"vote_count": 54,
+"vote_average": 7.455,
+"vote_count": 55,
 "directors": [
 "Steven C. Smith"
 ],
@@ -2382,8 +2382,8 @@
 "runtime": 168,
 "budget": 100000000,
 "revenue": 193772504,
-"vote_average": 7.315,
-"vote_count": 7562,
+"vote_average": 7.316,
+"vote_count": 7580,
 "directors": [
 "Martin Scorsese"
 ],
@@ -2448,8 +2448,8 @@
 "runtime": 97,
 "budget": null,
 "revenue": 2452566,
-"vote_average": 6.947,
-"vote_count": 47,
+"vote_average": 6.969,
+"vote_count": 48,
 "directors": [
 "George Butler"
 ],
@@ -2491,8 +2491,8 @@
 "runtime": 107,
 "budget": 6000000,
 "revenue": 1432687,
-"vote_average": 5.9,
-"vote_count": 122,
+"vote_average": 5.911,
+"vote_count": 123,
 "directors": [
 "Mike Hodges"
 ],
@@ -2533,8 +2533,8 @@
 "runtime": 117,
 "budget": 110000000,
 "revenue": 177238796,
-"vote_average": 6.421,
-"vote_count": 5212,
+"vote_average": 6.42,
+"vote_count": 5227,
 "directors": [
 "Joe Carnahan"
 ],
@@ -2578,7 +2578,7 @@
 "budget": 4500000,
 "revenue": 3606395,
 "vote_average": 6.3,
-"vote_count": 1296,
+"vote_count": 1302,
 "directors": [
 "Agnieszka Wojtowicz-Vosloo"
 ],
@@ -2641,7 +2641,7 @@
 "runtime": 103,
 "budget": null,
 "revenue": 4372130,
-"vote_average": 6.2,
+"vote_average": 6.211,
 "vote_count": 571,
 "directors": [
 "Peter Landesman"
@@ -2664,7 +2664,7 @@
 "budget": 30000000,
 "revenue": 119942387,
 "vote_average": 6.369,
-"vote_count": 4839,
+"vote_count": 4847,
 "directors": [
 "Jaume Collet-Serra"
 ],
@@ -2685,8 +2685,8 @@
 "runtime": 129,
 "budget": 42000000,
 "revenue": 75984700,
-"vote_average": 6.5,
-"vote_count": 2569,
+"vote_average": 6.47,
+"vote_count": 2578,
 "directors": [
 "Steve McQueen"
 ],
@@ -2708,8 +2708,8 @@
 "runtime": 111,
 "budget": 12700000,
 "revenue": 49196532,
-"vote_average": 5.8,
-"vote_count": 235,
+"vote_average": 5.831,
+"vote_count": 237,
 "directors": [
 "John H. Lee"
 ],
@@ -2730,8 +2730,8 @@
 "runtime": 143,
 "budget": 180000000,
 "revenue": 745013115,
-"vote_average": 7.145,
-"vote_count": 11966,
+"vote_average": 7.146,
+"vote_count": 11986,
 "directors": [
 "Andrew Adamson"
 ],
@@ -2750,8 +2750,8 @@
 "runtime": 100,
 "budget": 69000000,
 "revenue": 180613180,
-"vote_average": 6.302,
-"vote_count": 2835,
+"vote_average": 6.303,
+"vote_count": 2844,
 "directors": [
 "Sean Anders"
 ],
@@ -2791,7 +2791,7 @@
 "budget": 22000000,
 "revenue": 321365567,
 "vote_average": 8.571,
-"vote_count": 18248,
+"vote_count": 18280,
 "directors": [
 "Steven Spielberg"
 ],
@@ -2872,8 +2872,8 @@
 "runtime": 133,
 "budget": 30000000,
 "revenue": 67448651,
-"vote_average": 7.092,
-"vote_count": 3271,
+"vote_average": 7.093,
+"vote_count": 3284,
 "directors": [
 "Paul Haggis"
 ],
@@ -2936,8 +2936,8 @@
 "runtime": 119,
 "budget": 60000000,
 "revenue": 76419755,
-"vote_average": 5.9,
-"vote_count": 2887,
+"vote_average": 5.885,
+"vote_count": 2892,
 "directors": [
 "Hans Petter Moland"
 ],
@@ -2959,8 +2959,8 @@
 "runtime": 134,
 "budget": 14000000,
 "revenue": 14096321,
-"vote_average": 7.222,
-"vote_count": 726,
+"vote_average": 7.221,
+"vote_count": 727,
 "directors": [
 "Bille August"
 ],
@@ -2981,8 +2981,8 @@
 "runtime": 15,
 "budget": 4000000,
 "revenue": null,
-"vote_average": 7.005,
-"vote_count": 284,
+"vote_average": 7.009,
+"vote_count": 285,
 "directors": [
 "Richard Curtis",
 "Mat Whitecross"
@@ -3024,7 +3024,7 @@
 "budget": 209000000,
 "revenue": 303025485,
 "vote_average": 5.95,
-"vote_count": 6291,
+"vote_count": 6304,
 "directors": [
 "Peter Berg"
 ],
@@ -3145,8 +3145,8 @@
 "runtime": 147,
 "budget": null,
 "revenue": null,
-"vote_average": 7.5,
-"vote_count": 317,
+"vote_average": 7.536,
+"vote_count": 320,
 "directors": [
 "Susan Lacy"
 ],
@@ -3230,8 +3230,8 @@
 "runtime": 115,
 "budget": 110000000,
 "revenue": 253890701,
-"vote_average": 5.895,
-"vote_count": 5622,
+"vote_average": 5.894,
+"vote_count": 5637,
 "directors": [
 "F. Gary Gray"
 ],
@@ -3253,7 +3253,7 @@
 "budget": 30000000,
 "revenue": 130786397,
 "vote_average": 6.696,
-"vote_count": 4375,
+"vote_count": 4389,
 "directors": [
 "Jaume Collet-Serra"
 ],
@@ -3276,45 +3276,45 @@
 "vote_average": 6.4,
 "vote_count": 75,
 "directors": [
-"Francis Girod",
-"David Lynch",
-"Michael Haneke",
-"Vicente Aranda",
-"Claude Lelouch",
 "John Boorman",
+"Michael Haneke",
 "Costa-Gavras",
-"Alain Corneau",
-"Spike Lee",
 "Wim Wenders",
-"Abbas Kiarostami",
-"Cédric Klapisch",
-"Lasse Hallström",
 "Raymond Depardon",
+"David Lynch",
+"Lasse Hallström",
+"Cédric Klapisch",
+"Claude Lelouch",
+"Alain Corneau",
+"Francis Girod",
+"Spike Lee",
+"Vicente Aranda",
+"Abbas Kiarostami",
 "Theo Angelopoulos",
-"Merzak Allouache",
-"Ismail Merchant",
-"Gabriel Axel",
-"Peter Greenaway",
-"Sarah Moon",
-"Idrissa Ouedraogo",
+"Yoshishige Yoshida",
+"Fernando Trueba",
+"Hugh Hudson",
 "Helma Sanders-Brahms",
-"Jerry Schatzberg",
 "Zhang Yimou",
-"Claude Miller",
+"Ismail Merchant",
+"Sarah Moon",
 "Arthur Penn",
-"Andrei Konchalovsky",
+"Bigas Luna",
 "Nadine Trintignant",
+"Jerry Schatzberg",
+"Merzak Allouache",
+"Andrei Konchalovsky",
+"Claude Miller",
+"Gaston Kaboré",
+"Jaco Van Dormael",
+"Gabriel Axel",
+"Jacques Rivette",
+"Idrissa Ouedraogo",
+"James Ivory",
+"Patrice Leconte",
+"Peter Greenaway",
 "Liv Ullmann",
 "Régis Wargnier",
-"Jacques Rivette",
-"Bigas Luna",
-"Jaco Van Dormael",
-"Yoshishige Yoshida",
-"Patrice Leconte",
-"Hugh Hudson",
-"Gaston Kaboré",
-"Fernando Trueba",
-"James Ivory",
 "Youssef Chahine",
 "Lucian Pintilie"
 ],
@@ -3356,7 +3356,7 @@
 "budget": 250000000,
 "revenue": 1081041287,
 "vote_average": 7.802,
-"vote_count": 25394,
+"vote_count": 25433,
 "directors": [
 "Christopher Nolan"
 ],
@@ -3400,7 +3400,7 @@
 "budget": 40000000,
 "revenue": 252591708,
 "vote_average": 7.098,
-"vote_count": 7710,
+"vote_count": 7739,
 "directors": [
 "Richard Curtis"
 ],
@@ -3502,7 +3502,7 @@
 "budget": null,
 "revenue": null,
 "vote_average": 7.128,
-"vote_count": 4663,
+"vote_count": 4677,
 "directors": [
 "Joel Coen",
 "Ethan Coen"
@@ -3544,8 +3544,8 @@
 "runtime": 99,
 "budget": null,
 "revenue": 31220247,
-"vote_average": 6.4,
-"vote_count": 1979,
+"vote_average": 6.446,
+"vote_count": 1983,
 "directors": [
 "Mark Williams"
 ],
@@ -3629,7 +3629,7 @@
 "budget": 150000000,
 "revenue": 301970083,
 "vote_average": 5.769,
-"vote_count": 4685,
+"vote_count": 4696,
 "directors": [
 "Jonathan Liebesman"
 ],
@@ -3652,8 +3652,8 @@
 "vote_average": 6.8,
 "vote_count": 163,
 "directors": [
-"Glenn Leyburn",
-"Lisa Barros D'Sa"
+"Lisa Barros D'Sa",
+"Glenn Leyburn"
 ],
 "poster_path": "/aZcZKvqZFRxu3TgCiJzFu5Vb1GP.jpg",
 "overview": "An extraordinary look at the lives of a middle-aged couple in the midst of the wife's breast cancer diagnosis.",
@@ -3670,8 +3670,8 @@
 "runtime": 94,
 "budget": null,
 "revenue": null,
-"vote_average": 7.0,
-"vote_count": 40,
+"vote_average": 7.037,
+"vote_count": 41,
 "directors": [
 "Anthony Geffen"
 ],
@@ -3776,8 +3776,8 @@
 "runtime": 108,
 "budget": 23000000,
 "revenue": 23076711,
-"vote_average": 6.744,
-"vote_count": 1809,
+"vote_average": 6.742,
+"vote_count": 1812,
 "directors": [
 "Robert Lorenz"
 ],
@@ -3797,8 +3797,8 @@
 "runtime": 108,
 "budget": 40000000,
 "revenue": 7502846,
-"vote_average": 6.729,
-"vote_count": 2005,
+"vote_average": 6.726,
+"vote_count": 2010,
 "directors": [
 "Jonathan Hensleigh"
 ],
@@ -3839,7 +3839,7 @@
 "budget": 101339,
 "revenue": 2915266,
 "vote_average": 5.995,
-"vote_count": 306,
+"vote_count": 308,
 "directors": [
 "James D'Arcy"
 ],
@@ -3901,7 +3901,7 @@
 "budget": 46000000,
 "revenue": 23834809,
 "vote_average": 7.119,
-"vote_count": 3463,
+"vote_count": 3466,
 "directors": [
 "Martin Scorsese"
 ],
@@ -3963,8 +3963,8 @@
 "runtime": 99,
 "budget": 10000000,
 "revenue": 4048606,
-"vote_average": 6.657,
-"vote_count": 893,
+"vote_average": 6.7,
+"vote_count": 897,
 "directors": [
 "Jonny Campbell"
 ],
@@ -4007,8 +4007,8 @@
 "runtime": 117,
 "budget": 25000000,
 "revenue": 79781695,
-"vote_average": 6.581,
-"vote_count": 4340,
+"vote_average": 6.582,
+"vote_count": 4350,
 "directors": [
 "Joe Carnahan"
 ],
@@ -4071,8 +4071,8 @@
 "runtime": 91,
 "budget": 20000000,
 "revenue": 18685751,
-"vote_average": 6.477,
-"vote_count": 1450,
+"vote_average": 6.5,
+"vote_count": 1454,
 "directors": [
 "Nimród Antal"
 ],
@@ -4154,8 +4154,8 @@
 "runtime": 114,
 "budget": 30000000,
 "revenue": 13900000,
-"vote_average": 6.706,
-"vote_count": 1740,
+"vote_average": 6.703,
+"vote_count": 1746,
 "directors": [
 "Martin Campbell"
 ],
@@ -4176,8 +4176,8 @@
 "runtime": 104,
 "budget": 43000000,
 "revenue": 15902207,
-"vote_average": 6.1,
-"vote_count": 1316,
+"vote_average": 6.109,
+"vote_count": 1322,
 "directors": [
 "Mark Williams"
 ],
@@ -4199,7 +4199,7 @@
 "budget": 45000000,
 "revenue": 376100000,
 "vote_average": 6.371,
-"vote_count": 7384,
+"vote_count": 7399,
 "directors": [
 "Olivier Megaton"
 ],
@@ -4221,8 +4221,8 @@
 "vote_average": null,
 "vote_count": 0,
 "directors": [
-"Alec Moore",
 "Mark Wright",
+"Alec Moore",
 "Lawrence Fee"
 ],
 "poster_path": "/60SnW3wjXEW3f7mR8TNkM1ofBtD.jpg",
@@ -4240,8 +4240,8 @@
 "runtime": 109,
 "budget": 20000000,
 "revenue": 6262663,
-"vote_average": 5.7,
-"vote_count": 454,
+"vote_average": 5.738,
+"vote_count": 456,
 "directors": [
 "Neil Jordan"
 ],
@@ -4303,7 +4303,7 @@
 "runtime": 121,
 "budget": 27000000,
 "revenue": 16916617,
-"vote_average": 6.079,
+"vote_average": 6.1,
 "vote_count": 662,
 "directors": [
 "Peter Yates"
@@ -4325,8 +4325,8 @@
 "runtime": 138,
 "budget": 100000000,
 "revenue": 65700000,
-"vote_average": 6.6,
-"vote_count": 1270,
+"vote_average": 6.585,
+"vote_count": 1271,
 "directors": [
 "Kathryn Bigelow"
 ],
@@ -4346,8 +4346,8 @@
 "runtime": 94,
 "budget": 25000000,
 "revenue": 226830568,
-"vote_average": 7.418,
-"vote_count": 12625,
+"vote_average": 7.42,
+"vote_count": 12650,
 "directors": [
 "Pierre Morel"
 ],
@@ -4427,11 +4427,11 @@
 "budget": 14000000,
 "revenue": 48878502,
 "vote_average": 6.427,
-"vote_count": 1629,
+"vote_count": 1633,
 "directors": [
 "Sam Raimi"
 ],
-"poster_path": "/9fxGRzlINIvfPFhizMgbQaDDrK.jpg",
+"poster_path": "/xTB6EIDz4chQnVlMnLHOK7gPMlv.jpg",
 "overview": "Dr. Peyton Westlake is on the verge of realizing a major breakthrough in synthetic skin when his laboratory is destroyed by gangsters. Having been burned beyond recognition and forever altered by an experimental medical procedure, Westlake becomes known as Darkman, assuming alternate identities in his quest for revenge and a new life with a former love.",
 "imdb_id": "tt0099365",
 "trailer": "W8oGHvO2RgU"
@@ -4450,7 +4450,7 @@
 "budget": 30000000,
 "revenue": 3854594,
 "vote_average": 5.9,
-"vote_count": 567,
+"vote_count": 569,
 "directors": [
 "Hans Petter Moland"
 ],
@@ -4515,7 +4515,7 @@
 ],
 "runtime": 49,
 "number_of_episodes": 559,
-"vote_average": 7.2,
+"vote_average": 7.198,
 "vote_count": 298,
 "creators": [],
 "poster_path": "/vrbqaBXB8AALynQzpWz6JdCPEJS.jpg",
@@ -4550,8 +4550,8 @@
 ],
 "runtime": null,
 "number_of_episodes": 456,
-"vote_average": 7.417,
-"vote_count": 5235,
+"vote_average": 7.418,
+"vote_count": 5247,
 "creators": [
 "Seth MacFarlane"
 ],
@@ -4618,14 +4618,14 @@
 "title": "Nature",
 "status": "Returning Series",
 "first_air_date": "1982-10-10",
-"last_air_date": "2026-10-21",
+"last_air_date": "2026-11-25",
 "genres": [
 "Documentary",
 "Family"
 ],
 "runtime": 53,
-"number_of_episodes": 697,
-"vote_average": 7.947,
+"number_of_episodes": 700,
+"vote_average": 7.9,
 "vote_count": 47,
 "creators": [
 "Thomas Lovejoy",
@@ -4701,8 +4701,8 @@
 ],
 "runtime": null,
 "number_of_episodes": 1029,
-"vote_average": 6.869,
-"vote_count": 558,
+"vote_average": 6.873,
+"vote_count": 560,
 "creators": [
 "Dick Ebersol",
 "Lorne Michaels"
@@ -4722,8 +4722,8 @@
 ],
 "runtime": 48,
 "number_of_episodes": 110,
-"vote_average": 7.454,
-"vote_count": 559,
+"vote_average": 7.463,
+"vote_count": 562,
 "creators": [
 "Anthony Yerkovich"
 ],
@@ -4744,7 +4744,7 @@
 "runtime": null,
 "number_of_episodes": 6,
 "vote_average": 7.945,
-"vote_count": 524,
+"vote_count": 527,
 "creators": [
 "Dave Filoni"
 ],
@@ -4798,8 +4798,8 @@
 ],
 "runtime": null,
 "number_of_episodes": 5196,
-"vote_average": 4.2,
-"vote_count": 119,
+"vote_average": 4.275,
+"vote_count": 120,
 "creators": [
 "Barbara Walters",
 "Bill Geddie"
@@ -4812,15 +4812,15 @@
 "title": "The Daily Show",
 "status": "Returning Series",
 "first_air_date": "1996-07-22",
-"last_air_date": "2026-11-19",
+"last_air_date": "2026-12-01",
 "genres": [
 "News",
 "Comedy"
 ],
 "runtime": null,
 "number_of_episodes": 4300,
-"vote_average": 6.4,
-"vote_count": 684,
+"vote_average": 6.434,
+"vote_count": 685,
 "creators": [
 "Madeleine Smithberg",
 "Lizz Winstead"
@@ -4840,7 +4840,7 @@
 ],
 "runtime": null,
 "number_of_episodes": 11,
-"vote_average": 7.625,
+"vote_average": 7.6,
 "vote_count": 44,
 "creators": [
 "Conan O'Brien"
@@ -4860,8 +4860,8 @@
 ],
 "runtime": null,
 "number_of_episodes": 3251,
-"vote_average": 4.9,
-"vote_count": 102,
+"vote_average": 4.942,
+"vote_count": 103,
 "creators": [
 "Andy Cohen"
 ],
@@ -5009,8 +5009,8 @@
 ],
 "runtime": 42,
 "number_of_episodes": 1510,
-"vote_average": 7.2,
-"vote_count": 275,
+"vote_average": 7.166,
+"vote_count": 277,
 "creators": [
 "Conan O'Brien"
 ],
@@ -5088,8 +5088,8 @@
 ],
 "runtime": null,
 "number_of_episodes": 133,
-"vote_average": 8.5,
-"vote_count": 2479,
+"vote_average": 8.459,
+"vote_count": 2487,
 "creators": [
 "George Lucas"
 ],
@@ -5118,7 +5118,7 @@
 "title": "The Simpsons",
 "status": "Returning Series",
 "first_air_date": "1989-12-17",
-"last_air_date": "2026-11-15",
+"last_air_date": "2026-11-29",
 "genres": [
 "Animation",
 "Comedy"
@@ -5126,7 +5126,7 @@
 "runtime": null,
 "number_of_episodes": 816,
 "vote_average": 8.03,
-"vote_count": 11203,
+"vote_count": 11220,
 "creators": [
 "Matt Groening"
 ],
@@ -5247,15 +5247,15 @@
 "title": "The Tonight Show Starring Jimmy Fallon",
 "status": "Returning Series",
 "first_air_date": "2014-02-17",
-"last_air_date": "2026-11-11",
+"last_air_date": "2026-12-02",
 "genres": [
 "Comedy",
 "Talk"
 ],
 "runtime": null,
-"number_of_episodes": 2441,
-"vote_average": 5.802,
-"vote_count": 406,
+"number_of_episodes": 2452,
+"vote_average": 5.8,
+"vote_count": 407,
 "creators": [],
 "poster_path": "/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
 "trailer": "q-0YafsWK_M",
@@ -5272,8 +5272,8 @@
 ],
 "runtime": null,
 "number_of_episodes": 1860,
-"vote_average": 5.1,
-"vote_count": 140,
+"vote_average": 5.113,
+"vote_count": 141,
 "creators": [],
 "poster_path": "/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
 "trailer": "rLwbzGyC6t4",
@@ -5290,8 +5290,8 @@
 ],
 "runtime": null,
 "number_of_episodes": 1816,
-"vote_average": 6.08,
-"vote_count": 375,
+"vote_average": 6.093,
+"vote_count": 377,
 "creators": [],
 "poster_path": "/9jkThAGYj2yp8jsS6Nriy5mzKFT.jpg",
 "trailer": "aPIf3YMiUwc",
@@ -5301,7 +5301,7 @@
 "title": "60 Minutes",
 "status": "Returning Series",
 "first_air_date": "1968-09-24",
-"last_air_date": "2026-11-22",
+"last_air_date": "2026-11-29",
 "genres": [
 "News"
 ],
@@ -5327,8 +5327,8 @@
 ],
 "runtime": null,
 "number_of_episodes": 41,
-"vote_average": 8.0,
-"vote_count": 904,
+"vote_average": 8.039,
+"vote_count": 905,
 "creators": [
 "Donald Glover"
 ],
@@ -5347,8 +5347,8 @@
 ],
 "runtime": null,
 "number_of_episodes": 1465,
-"vote_average": 4.534,
-"vote_count": 44,
+"vote_average": 4.456,
+"vote_count": 45,
 "creators": [
 "Pablo Motos"
 ],
@@ -5422,8 +5422,8 @@
 ],
 "runtime": null,
 "number_of_episodes": 36,
-"vote_average": 7.617,
-"vote_count": 1521,
+"vote_average": 7.6,
+"vote_count": 1524,
 "creators": [
 "Seth MacFarlane"
 ],
@@ -5442,8 +5442,8 @@
 ],
 "runtime": 23,
 "number_of_episodes": 19,
-"vote_average": 8.1,
-"vote_count": 464,
+"vote_average": 8.14,
+"vote_count": 469,
 "creators": [
 "Lisa McGee"
 ],
@@ -5573,8 +5573,8 @@
 ],
 "runtime": null,
 "number_of_episodes": 6,
-"vote_average": 6.999,
-"vote_count": 2438,
+"vote_average": 6.997,
+"vote_count": 2448,
 "creators": [],
 "poster_path": "/qJRB789ceLryrLvOKrZqLKr2CGf.jpg",
 "trailer": "TWTfhyvzTx0",
