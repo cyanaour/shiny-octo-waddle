@@ -1534,6 +1534,26 @@
 "imdb_id": "tt0270444",
 "trailer": "vnA5_8s34nM"
 },
+"movie:1874776": {
+"title": "Benjamin Franklin: A film by Ken Burns",
+"status": "Released",
+"release_date": null,
+"genres": [
+"Documentary"
+],
+"runtime": 225,
+"budget": null,
+"revenue": null,
+"vote_average": null,
+"vote_count": 0,
+"directors": [
+"Ken Burns"
+],
+"poster_path": "/8WKg0nEYyK8ulb8JtdM6qfgxjES.jpg",
+"overview": "Exploring the life and work of writer and publisher, scientist and inventor, diplomat and signer of both the Declaration of Independence and the United States Constitution: Benjamin Franklin.",
+"imdb_id": "tt16415264",
+"trailer": null
+},
 "movie:188161": {
 "title": "A Million Ways to Die in the West",
 "status": "Released",
